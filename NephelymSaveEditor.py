@@ -1902,7 +1902,7 @@ class Nephelym(NephelymBase):
         elif size in self.TRAIT_SIZE.values():
             new_size = size
         else:
-            raise Exception(f'{race} not a valid race')
+            raise Exception(f'{size} not a valid size')
         for size in self.TRAIT_SIZE:
             self.remove_trait(size)
         self.add_trait(new_size)
